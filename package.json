@@ -1,0 +1,30 @@
+{
+  "name": "game-blog",
+  "version": "",
+  "description": "description",
+  "author": "hh.gumustas <hasangumustas@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier .",
+    "format:write": "prettier --write ."
+  },
+  "dependencies": {
+    "@pinia/nuxt": "*",
+    "pinia": "*"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "*",
+    "@nuxtjs/tailwindcss": "*",
+    "eslint": "*",
+    "eslint-config-prettier": "*",
+    "nuxt": "3.0.0-rc.6",
+    "prettier": "*",
+    "typescript": "*"
+  }
+}
